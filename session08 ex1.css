@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.item {
+  width: calc(50% - 20px);
+  background-color: lightblue;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+}
+.item large {
+  width: calc(100% - 20px);
+  background-color: #acd7e6;
+  color: black;
+}
+
+@media screen and (max-width: 1024px) {
+  .item {
+    width: calc(100% - 20px);
+  }
+}
